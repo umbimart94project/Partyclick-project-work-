@@ -31,7 +31,10 @@ Su Windows, se necessario, sostituire `python` con `py`. Su macOS/Linux può ess
 Una riga = una richiesta di un singolo servizio. Tutte le richieste, incluse le annullate, contano per il volume. Incassi = corrispettivo lordo simulato dei servizi completati, non utile o ricavo netto della piattaforma. Durata media = minuti effettivi dei soli completati, esclusa attesa pre-servizio. Clienti attivi = almeno un servizio completato nel filtro; ricorrenti = almeno due completati / attivi. Per insieme vuoto, durata e ricorrenza non definite. Zona = area di erogazione, coincidente per ipotesi con quella di cliente, fornitore e operatore. I filtri ricalcolano tutte le metriche nel browser; i risultati generali sono verificabili con SQL. Importi in centesimi nel database.
 
 ## GitHub
-Creare un repository, ad esempio `partyclick-project-work`, e caricare i file singolarmente nella radice (Add file > Upload files). Non caricare la carriera universitaria né il PDF con dati identificativi in un repository pubblico. Facoltativamente: Settings > Pages > Deploy from a branch > main > /(root). Dopo la pubblicazione, usare il link realmente generato da GitHub Pages; il file `index.html` è autonomo. Il progetto non è ancora pubblicato su GitHub.
+- [Repository PartyClick](https://github.com/umbimart94project/Partyclick-project-work-)
+- [Dashboard online](https://umbimart94project.github.io/Partyclick-project-work-/)
+
+I file tecnici sono disponibili nella radice del repository. La dashboard è pubblicata con GitHub Pages e il file `index.html` rimane utilizzabile anche offline. I documenti universitari con dati identificativi sono conservati separatamente.
 
 ## Limiti
 Dati artificiali e semplificati; nessuna integrazione in tempo reale, nessuna previsione di mercato, nessuna gestione storica delle dimensioni, nessuna autenticazione. Il file HTML contiene un'istantanea dei dati e va rigenerato dopo ogni nuovo caricamento. Per uso operativo reale servirebbero controlli di accesso, audit, aggiornamenti incrementali e procedure di tutela dei dati.
