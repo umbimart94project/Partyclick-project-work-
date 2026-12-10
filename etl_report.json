@@ -1,0 +1,13 @@
+{
+  "clienti": 360,
+  "fornitori": 300,
+  "operatori": 330,
+  "richieste_grezze": 582,
+  "richieste_caricate": 580,
+  "duplicati_richieste": 2,
+  "duplicati_dimensioni": 0,
+  "stati_normalizzati": 34,
+  "importi_normalizzati": 44,
+  "giorni": 181,
+  "integrita": "ok"
+}
